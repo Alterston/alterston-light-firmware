@@ -1,24 +1,24 @@
 {
  "name": "Alterston Light",
- "latest": "0.8.0",
- "date": "2026-11-28",
- "notes": "PCA9685 (бета), экран 3,12″, погода, сон экрана ночью. Закрыта утечка паролей из резервной копии настроек. Ставил 0.7.9 с PCA9685? Проверь «Общие» → «Оборудование».",
+ "latest": "0.8.1",
+ "date": "2026-12-04",
+ "notes": "Малые проценты: галочка «все драйверы загораются вместе». Разрядность ШИМ сама. Экран гаснет во сколько скажешь. Погода «сейчас и завтра», части экрана 3,12″. PAR в точках. Исправлен поиск сетей Wi-Fi.",
  "ota": {
-  "url": "fw/0.8.0/alterston_light_0.8.0_ota.bin",
-  "size": 1248848,
-  "sha256": "eed2c760c7a1150ea6bb0520b322bd6a6ed99ebd043a40fb2b85dd2bc8eb015d"
+  "url": "fw/0.8.1/alterston_light_0.8.1_ota.bin",
+  "size": 1239264,
+  "sha256": "a4d7dba3dd39c9e9b31f85f1aee9a4f6ff13f55166a390860fb18a61c4c34818"
  },
  "page": {
-  "url": "fw/0.8.0/alterston_light_0.8.0_page.htm.gz",
-  "size": 476214,
-  "sha256": "f8556c986d3fe40d44a674aa69acbd32cd4ad654d7b088f0cf2139783141aedf"
+  "url": "fw/0.8.1/alterston_light_0.8.1_page.htm.gz",
+  "size": 484489,
+  "sha256": "c9e101186ea93b67babdf697c0c9f5e79aaea9f8eed9d1212c89dcfbf1fb6453"
  },
  "usb": {
-  "url": "download/Alterston_Light_0.8.0_beta.zip",
-  "size": 7603246,
-  "sha256": "ccfc44f27f862897e7535aa7a9fba7f94b17967a3ab5c130de87aa75f4d63b37"
+  "url": "download/Alterston_Light_0.8.1_beta.zip",
+  "size": 7625411,
+  "sha256": "2fa1472cd0384c2896c053a918a6defdeeeb33ea4721e7244225e136404d6987"
  },
  "min": "0.6.0",
  "base": "https://alterston.github.io/alterston-light-firmware/",
- "sig": "MEUCIDwKMf05IK9mPh1kgqqBpOvqYfFcs5bIFHjkuFArcmpJAiEApJ9IYBgpa97Nd5P1MQV9dUUZRlqO1L7esNUgIFURoHY="
+ "sig": "MEYCIQDvFQPC6/qhLno4vBpWx9ATlORIeWjpQ3UQWgxEcnmELwIhAL4EMAwZ7E0A4S5U1f4Z0wgJUhuJNgxL/hOa0iFsmJS4"
 }
