@@ -1,7 +1,7 @@
 {
  "name": "Alterston Light",
  "latest": "0.8.1",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "notes": "Малые проценты: галочка «все драйверы загораются вместе». Разрядность ШИМ сама. Экран гаснет во сколько скажешь. Погода «сейчас и завтра», части экрана 3,12″. PAR в точках. Исправлен поиск сетей Wi-Fi.",
  "ota": {
   "url": "fw/0.8.1/alterston_light_0.8.1_ota.bin",
@@ -15,8 +15,8 @@
  },
  "usb": {
   "url": "download/Alterston_Light_0.8.1_beta.zip",
-  "size": 7625411,
-  "sha256": "2fa1472cd0384c2896c053a918a6defdeeeb33ea4721e7244225e136404d6987"
+  "size": 7625586,
+  "sha256": "3ff37e63183e1fc15264a097880d01dccc2787f7e2837f0d3095daf3e89cc0c2"
  },
  "min": "0.6.0",
  "base": "https://alterston.github.io/alterston-light-firmware/",
