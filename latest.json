@@ -1,24 +1,24 @@
 {
  "name": "Alterston Light",
- "latest": "0.8.1",
- "date": "2026-12-05",
- "notes": "Малые проценты: галочка «все драйверы загораются вместе». Разрядность ШИМ сама. Экран гаснет во сколько скажешь. Погода «сейчас и завтра», части экрана 3,12″. PAR в точках. Исправлен поиск сетей Wi-Fi.",
+ "latest": "0.8.2",
+ "date": "2026-12-07",
+ "notes": "Исправления после независимой проверки 0.8.1. Включение без вспышек. Реле таймеров: до 6 с платой PCA9685. Telegram: проверка работает при включённых командах. Исправлена установка шнуром.",
  "ota": {
-  "url": "fw/0.8.1/alterston_light_0.8.1_ota.bin",
-  "size": 1239264,
-  "sha256": "a4d7dba3dd39c9e9b31f85f1aee9a4f6ff13f55166a390860fb18a61c4c34818"
+  "url": "fw/0.8.2/alterston_light_0.8.2_ota.bin",
+  "size": 1248496,
+  "sha256": "0499eb810f62a6a892317cf4110092b5ce4ba4f35075f14a353b2b1eec405e4a"
  },
  "page": {
-  "url": "fw/0.8.1/alterston_light_0.8.1_page.htm.gz",
-  "size": 484489,
-  "sha256": "c9e101186ea93b67babdf697c0c9f5e79aaea9f8eed9d1212c89dcfbf1fb6453"
+  "url": "fw/0.8.2/alterston_light_0.8.2_page.htm.gz",
+  "size": 487967,
+  "sha256": "aaad0c4fbc67191120e7e8d0450d332b70cacbdcc4f36ff6546c62ec8c86c3a9"
  },
  "usb": {
-  "url": "download/Alterston_Light_0.8.1_beta.zip",
-  "size": 7625586,
-  "sha256": "3ff37e63183e1fc15264a097880d01dccc2787f7e2837f0d3095daf3e89cc0c2"
+  "url": "download/Alterston_Light_0.8.2_beta.zip",
+  "size": 7659975,
+  "sha256": "63211f75afbf4eef9c63af83ea0a6ed2aee386629e4f7a7dccbe98a905d3e76d"
  },
  "min": "0.6.0",
  "base": "https://alterston.github.io/alterston-light-firmware/",
- "sig": "MEYCIQDvFQPC6/qhLno4vBpWx9ATlORIeWjpQ3UQWgxEcnmELwIhAL4EMAwZ7E0A4S5U1f4Z0wgJUhuJNgxL/hOa0iFsmJS4"
+ "sig": "MEUCIQDNnQ0A/DgFbh2aZcuAUi2hK3VvdhTku+ntsp9rBBhHZQIgc6P+Z0CtFrXTFloQKguBUgr9Z6fLUVntM/G/755tFnk="
 }
