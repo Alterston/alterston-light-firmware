@@ -1,24 +1,24 @@
 {
  "name": "Alterston Light",
- "latest": "0.8.2",
- "date": "2026-12-07",
- "notes": "Исправления после независимой проверки 0.8.1. Включение без вспышек. Реле таймеров: до 6 с платой PCA9685. Telegram: проверка работает при включённых командах. Исправлена установка шнуром.",
+ "latest": "0.8.3",
+ "date": "2026-12-13",
+ "notes": "Исправления: файл страницы больше не отклоняется ошибкой «Внутри файла нет страницы», переустановка той же версии без ложного «не прошла самопроверку», понятный отказ при нехватке памяти вместо перезагрузки.",
  "ota": {
-  "url": "fw/0.8.2/alterston_light_0.8.2_ota.bin",
-  "size": 1248496,
-  "sha256": "0499eb810f62a6a892317cf4110092b5ce4ba4f35075f14a353b2b1eec405e4a"
+  "url": "fw/0.8.3/alterston_light_0.8.3_ota.bin",
+  "size": 1248704,
+  "sha256": "fbffdb084ac45f8d1b7f71aa84dc5d2b9e863f2487aec32e7cb8456880447260"
  },
  "page": {
-  "url": "fw/0.8.2/alterston_light_0.8.2_page.htm.gz",
-  "size": 487967,
-  "sha256": "aaad0c4fbc67191120e7e8d0450d332b70cacbdcc4f36ff6546c62ec8c86c3a9"
+  "url": "fw/0.8.3/alterston_light_0.8.3_page.htm.gz",
+  "size": 488133,
+  "sha256": "3add4cc77a5dcd29fa99212e4e70ad93701c5a8807bd171ee1945126864e006e"
  },
  "usb": {
-  "url": "download/Alterston_Light_0.8.2_beta.zip",
-  "size": 7659975,
-  "sha256": "63211f75afbf4eef9c63af83ea0a6ed2aee386629e4f7a7dccbe98a905d3e76d"
+  "url": "download/Alterston_Light_0.8.3_beta.zip",
+  "size": 7663337,
+  "sha256": "b1d5bab8598d53c91f3f2197a9926e53431ca0a42e95e50a4c71ff089ebecfb2"
  },
  "min": "0.6.0",
  "base": "https://alterston.github.io/alterston-light-firmware/",
- "sig": "MEUCIQDNnQ0A/DgFbh2aZcuAUi2hK3VvdhTku+ntsp9rBBhHZQIgc6P+Z0CtFrXTFloQKguBUgr9Z6fLUVntM/G/755tFnk="
+ "sig": "MEUCIFSZCQ3tkAYz1HR3tAXiTU0cQXal13PjASrF6rd1+teOAiEAqM4zytBjrplvKnH7ov45jaJXmirEIwVD/7X8nW1b0Gg="
 }
